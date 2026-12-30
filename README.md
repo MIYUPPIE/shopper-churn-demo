@@ -41,6 +41,6 @@ env -u PYTHONPATH .venv/bin/python -m pytest -q   # the prefix keeps ROS test pl
 
 This folder is meant to be the root of its own GitHub repo. The survey must never be added: `.gitignore` blocks it and the GitHub workflow fails if it appears.
 
-1. Commit, then run `scripts/push-github.sh`. It pushes only this folder to the private repo `MIYUPPIE/shopper-churn-demo` and refuses if a spreadsheet is anywhere in the history.
+1. Commit, then run `scripts/push-github.sh`. It pushes only this folder to the public repo `MIYUPPIE/shopper-churn-demo` and refuses if a spreadsheet or secrets file is anywhere in the history.
 2. In Streamlit Community Cloud, create an app from that repo: branch `main`, file `app.py`, Python 3.12.
 3. Each push to the main branch then updates the app. Streamlit does not wait for the tests, so protect the main branch and merge only when they pass.
