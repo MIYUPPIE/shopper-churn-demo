@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# survey answers must never be committed
+*.xlsx
+*.csv
+.streamlit/secrets.toml
